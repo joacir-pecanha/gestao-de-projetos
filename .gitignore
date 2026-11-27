@@ -1,0 +1,7 @@
+# Microsoft Office temporary lock files
+~$*
+*.tmp
+
+# OS metadata
+Thumbs.db
+.DS_Store
