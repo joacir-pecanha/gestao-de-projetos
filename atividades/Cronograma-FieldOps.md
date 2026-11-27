@@ -120,7 +120,7 @@ Elaborado conforme os processos de **Gerenciamento do Tempo do Projeto (PMBOK 6.
 | A50 | Atividade | EAP 5.4 / EP-08 | Consolidação de docs/evidencias-release-mvp.md, limitações conhecidas e README.md | A49 (TI) | 1d | 2 SP | 18/11/2026 | 18/11/2026 | Joacir Peçanha (Tech Lead) |
 | A51 | Atividade | EAP 5.4 / EP-08 | Redação e revisão final do Relatório ABNT e artefatos da disciplina | A49 (TI) | 2d | 3 SP | 18/11/2026 | 19/11/2026 | Joacir Peçanha (Tech Lead) |
 | A52 | Atividade | EAP 5.4 / EP-08 | Roteiro cronometrado (roteiro-demonstracao-e2e.md) e apresentação final do MVP | A50 (TI), A51 (TI) | 1d | 2 SP | 20/11/2026 | 20/11/2026 | Joacir Peçanha / Prof. Glauco Todesco |
-| **M08** | **Marco** | EAP 5.4 / EP-08 | **Marco 8 — Release MVP Homologado Ponta a Ponta e Encerramento do Projeto (EP-08)** | A52 (TI) | **0d** | — | **20/11/2026** | **20/11/2026** | Prof. Deivison Takatu / Banca |
+| **M08** | **Marco** | EAP 5.4 / EP-08 | **Marco 8 — Release MVP Homologado Ponta a Ponta e Encerramento do Projeto (EP-08)** | A52 (TI) | **0d** | — | **20/11/2026** | **20/11/2026** | Prof. Glauco Todesco / Banca |
 
 ---
 
