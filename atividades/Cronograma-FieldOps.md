@@ -10,7 +10,7 @@ Elaborado conforme os processos de **Gerenciamento do Tempo do Projeto (PMBOK 6.
 |---|---|
 | **Projeto** | FieldOps — Plataforma Integrada Offline-First de Inspeções Técnicas em Campo |
 | **Gerente do Projeto / Tech Lead** | Joacir Peçanha Moreira Filho |
-| **Orientador / Patrocinador** | Prof. Me. Deivison S. Takatu (UniSENAI-SP) |
+| **Orientador / Patrocinador** | Prof. Me. Deivison S. Takatu (UniSENAI-e Prof. Me. Glauco Todesco (UniSENAI-SP)SP)  |
 | **Horizonte do MVP (Programa 1 — P0)** | **16 semanas (80 dias úteis)** — `03/08/2026` a `20/11/2026` |
 | **Total de Itens Planejados** | **60 itens** (**52 atividades** `A01`–`A52` + **8 marcos** `M01`–`M08`) |
 | **Calendário Base** | Dias úteis (segunda a sexta-feira), 5 dias/semana (`S01` a `S16`) |
@@ -45,7 +45,7 @@ Elaborado conforme os processos de **Gerenciamento do Tempo do Projeto (PMBOK 6.
 | A07 | Atividade | EAP 1.2 | Redação das especificações SDD (SPEC-001 SQLite, SPEC-002 Outbox, SPEC-003 Checklist) | A06 (TI) | 3d | 5 SP | 14/08/2026 | 18/08/2026 | Joacir Peçanha (Arquiteto) |
 | A08 | Atividade | EAP 1.2 | Definição do contrato OpenAPI 3.2 (/v3/api-docs) e schemas compartilhados Zod | A07 (TI) | 2d | 3 SP | 19/08/2026 | 20/08/2026 | Joacir Peçanha (Arquiteto) |
 | A09 | Atividade | EAP 1.4 | Estruturação do backlog SDD (8 épicos, 22 tasks) e quadro Kanban no GitHub Projects | A05 (TI), A08 (TI) | 1d | 2 SP | 21/08/2026 | 21/08/2026 | Joacir Peçanha (Tech Lead) |
-| **M01** | **Marco** | EAP 1.0 | **Marco 1 — Linha de Base de Escopo, Arquitetura e Contratos SDD Aprovada** | A09 (TI) | **0d** | — | **21/08/2026** | **21/08/2026** | Joacir Peçanha / Prof. Deivison |
+| **M01** | **Marco** | EAP 1.0 | **Marco 1 — Linha de Base de Escopo, Arquitetura e Contratos SDD Aprovada** | A09 (TI) | **0d** | — | **21/08/2026** | **21/08/2026** | Joacir Peçanha / Prof. Glauco Todesco|
 
 ### Fase 2 — Fundação de Dados, Identidade (`EP-01`) e Cadastros Mestres (`EP-02`) (Semanas S04–S06)
 
@@ -119,7 +119,7 @@ Elaborado conforme os processos de **Gerenciamento do Tempo do Projeto (PMBOK 6.
 | A49 | Atividade | EAP 5.4 / EP-08 | Validação E2E automatizada DemoSeedAndReleaseE2EIntegrationTest (19 passos AC-RELEASE) | A48 (TI) | 2d | 5 SP | 16/11/2026 | 17/11/2026 | Frente QA / Tech Lead |
 | A50 | Atividade | EAP 5.4 / EP-08 | Consolidação de docs/evidencias-release-mvp.md, limitações conhecidas e README.md | A49 (TI) | 1d | 2 SP | 18/11/2026 | 18/11/2026 | Joacir Peçanha (Tech Lead) |
 | A51 | Atividade | EAP 5.4 / EP-08 | Redação e revisão final do Relatório ABNT e artefatos da disciplina | A49 (TI) | 2d | 3 SP | 18/11/2026 | 19/11/2026 | Joacir Peçanha (Tech Lead) |
-| A52 | Atividade | EAP 5.4 / EP-08 | Roteiro cronometrado (roteiro-demonstracao-e2e.md) e apresentação final do MVP | A50 (TI), A51 (TI) | 1d | 2 SP | 20/11/2026 | 20/11/2026 | Joacir Peçanha / Prof. Deivison |
+| A52 | Atividade | EAP 5.4 / EP-08 | Roteiro cronometrado (roteiro-demonstracao-e2e.md) e apresentação final do MVP | A50 (TI), A51 (TI) | 1d | 2 SP | 20/11/2026 | 20/11/2026 | Joacir Peçanha / Prof. Glauco Todesco |
 | **M08** | **Marco** | EAP 5.4 / EP-08 | **Marco 8 — Release MVP Homologado Ponta a Ponta e Encerramento do Projeto (EP-08)** | A52 (TI) | **0d** | — | **20/11/2026** | **20/11/2026** | Prof. Deivison Takatu / Banca |
 
 ---
@@ -128,14 +128,14 @@ Elaborado conforme os processos de **Gerenciamento do Tempo do Projeto (PMBOK 6.
 
 | Marco | Nome do Marco | Semana | Data Alvo | Critério de Verificação / Entregável Associado | Responsável pela Aprovação |
 |---|---|---:|---|---|---|
-| **M01** | Marco 1 — Linha de Base de Escopo, Arquitetura e Contratos SDD Aprovada | S03 | 21/08/2026 | TAP assinado, 90 RNs catalogadas, EAP definida, SPEC-001..003 e OpenAPI 3.2 publicados. | Joacir Peçanha / Prof. Deivison |
+| **M01** | Marco 1 — Linha de Base de Escopo, Arquitetura e Contratos SDD Aprovada | S03 | 21/08/2026 | TAP assinado, 90 RNs catalogadas, EAP definida, SPEC-001..003 e OpenAPI 3.2 publicados. | Joacir Peçanha / Prof. Glauco Todesco |
 | **M02** | Marco 2 — Núcleo de Identidade, JWT e Controle RBAC Concluído (EP-01) | S05 | 02/09/2026 | Login/Refresh JWT funcionando em API, Web e Mobile; RBAC validado com 10 casos em `AuthControllerTest`. | Joacir Peçanha (Tech Lead) |
 | **M03** | Marco 3 — Cadastros Mestres e QR Code Único Concluídos (EP-02) | S06 | 11/09/2026 | CRUD completo de usuários, clientes, locais e equipamentos com QR Code único (`AC-USERS`, `AC-MASTER`). | Joacir Peçanha (Tech Lead) |
 | **M04** | Marco 4 — Modelos Versionados e Agendamento com Snapshots Concluídos (EP-03 e EP-04) | S09 | 02/10/2026 | Construtor de templates com versionamento imutável e agendamento com geração de `InspectionItemSnapshot`. | Joacir Peçanha (Tech Lead) |
 | **M05** | Marco 5 — Execução Completa de Inspeções Offline no Mobile Concluída (EP-05) | S10 | 08/10/2026 | Checklist dinâmico de 8 tipos, QR scanner, GPS pontual, fotos SHA-256 e NCs persistidos em SQLite offline. | Joacir Peçanha (Tech Lead) |
 | **M06** | Marco 6 — Operação Offline e Sincronização Outbox Idempotente Concluídas (EP-06) | S12 | 23/10/2026 | Fila `OutboxEngine` sincronizando em lote com idempotência `ALREADY_PROCESSED`, upload multipart e detecção `409`. | Joacir Peçanha (Tech Lead) |
 | **M07** | Marco 7 — Revisão Técnica Web, Auditoria e Dashboard Concluídos (EP-07) | S14 | 06/11/2026 | Revisão Web com lightbox de evidências, aprovação/reprovação com motivo, `AuditEvent` e dashboard operacional. | Joacir Peçanha (Tech Lead) |
-| **M08** | Marco 8 — Release MVP Homologado Ponta a Ponta e Encerramento do Projeto (EP-08) | S16 | 20/11/2026 | 342 testes aprovados, `AC-RELEASE` (19 passos) validado, stack AWS CloudFormation pronta e Relatório ABNT entregue. | Prof. Deivison Takatu / Banca |
+| **M08** | Marco 8 — Release MVP Homologado Ponta a Ponta e Encerramento do Projeto (EP-08) | S16 | 20/11/2026 | 342 testes aprovados, `AC-RELEASE` (19 passos) validado, stack AWS CloudFormation pronta e Relatório ABNT entregue. | Prof. Glauco Todesco / Banca |
 
 ---
 
